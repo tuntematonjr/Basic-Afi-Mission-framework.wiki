@@ -5,4 +5,5 @@ If someone is late, all remaining free slots will be open for a safe start + 5 m
 During the mission, if a player disconnects, the unit lies down, and if it does not take damage, the player can JIP and resume from that position with the same gear.
 
 To disable this, put following line at init.sqf and make sure it is run for everyone.
+
 `afi_jip_enabled = false;`
