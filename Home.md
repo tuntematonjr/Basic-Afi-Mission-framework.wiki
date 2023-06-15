@@ -5,7 +5,7 @@ Welcome to the Basic-Afi-Mission-framework wiki!
 
 * [Code Optimisation](https://community.bistudio.com/wiki/Code_Optimisation)
 
-We highly suggest that everyone follows ace standards for coding, at least that you dont use scheduled environment
+We highly suggest that everyone follows ACE standards for coding, at least that you don't use a scheduled environment.
 * [ACE coding guidelines](https://ace3.acemod.org/wiki/development/coding-guidelines.html)
 * [ACE Arma 3 Scheduler and our Practices](https://ace3.acemod.org/wiki/development/arma-3-scheduler-and-our-practices.html)
 
