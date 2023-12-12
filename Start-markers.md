@@ -7,6 +7,8 @@ There is lots of settings at addon options -> `Tun Utilities - Startmakers & BFT
 ### For vehicles
 Each vehicle needs to have side variable set.
 
+Side needs to be: `west, east, resistance, civilian`
+
 ```sqf
-_vehicle setVariable ["tunuti_startmarkers_vehicleSide", side, true]; //Side needs to be: west, east, resistance, civilian
+_vehicle setVariable ["tunuti_startmarkers_vehicleSide", side, true];
 ```
