@@ -11,10 +11,15 @@ To disable creation of radiochannels based on squad.
 You can set following variable to `true` on group: `tunuti_radiochannels_skipSquad`
 
 Exaplmes
-Put this to groups init field `this setVariable ["tunuti_radiochannels_skipSquad", true];`
+Put this to groups init field 
+```sqf
+this setVariable ["tunuti_radiochannels_skipSquad", true];
+```
 
-or
+or put this to one of the units init field 
+```sqf
+(group this) setVariable ["tunuti_radiochannels_skipSquad", true];
+```
 
-Put this to one of the units init field `(group this) setVariable ["tunuti_radiochannels_skipSquad", true];`
 
-Also there is toggle button for this at units atributes. You need to toggle it from group leader to have affect.
+Also there is toggle button for this at units atributes. You need to toggle it from group leader to have affect. (If this is not precent, you hava
