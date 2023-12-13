@@ -12,3 +12,4 @@ To disable this system, put following line to init.sqf
 ```sqf
 AFI_gear_allGroups = false;
 ```
+![20231213181426_1](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/assets/15962001/5b45ce85-2c8e-41fe-a284-149f9099e4a0)
