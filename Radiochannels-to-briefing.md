@@ -22,4 +22,4 @@ or put this to one of the units init field
 ```
 
 
-Also there is toggle button for this at units atributes. You need to toggle it from group leader to have affect. (If this is not precent, you hava
+Also there is toggle button for this at units atributes. You need to toggle it from group leader to have affect. (If this is not precent, mod is not yet updated)
