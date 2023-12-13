@@ -1,7 +1,7 @@
 Setting afi safestart.
 
 ## Calling the safestart function at init
-Have following function called at server. You can use ` initServer.sqf ` for this.
+Have following function must be called at server. You can use ` initServer.sqf ` for this.
 
 ```sqf
 [] call afi_safestart_fnc_start;
