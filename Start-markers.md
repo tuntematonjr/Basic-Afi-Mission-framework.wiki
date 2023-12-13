@@ -12,3 +12,5 @@ Side needs to be: `west, east, resistance, civilian`
 ```sqf
 _vehicle setVariable ["tunuti_startmarkers_vehicleSide", side, true];
 ```
+
+![20210825220148_1 – kopio](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/assets/15962001/1242a0a2-fc80-4523-83fc-22125e383053)
