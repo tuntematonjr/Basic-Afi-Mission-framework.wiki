@@ -1,5 +1,5 @@
 # Radiochannels to briefing
-We have automatic system for creating command and signal. 
+This is automatic system for creating command and signal tab for briefing. This can be disabled from CBA addon settings.
 
 Defaulty you dont need to change anythig, but there is settings at addon options -> `"Tun Utilities - Radio channels"`. Every option should have tooltip.
 
@@ -23,3 +23,5 @@ or put this to one of the units init field
 
 
 Also there is toggle button for this at units atributes. You need to toggle it from group leader to have affect. (If this is not precent, mod is not yet updated to include it)
+
+![20231213181107_1](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/assets/15962001/a9c416eb-d4ee-42e1-85ca-12743d116807)
