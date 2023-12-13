@@ -13,4 +13,5 @@ When planning mode is active
 
 To enable planning mode, admin needs to write `#planningmode` to chat. That command is toggle and writing it again disables planning mode.
 
-![20231111165939_1](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/assets/15962001/48236c47-bcbf-4f35-8184-74e02c1cf0a9)
+![Uploading 20231111165939_1 – kopio.jpg…]()
+
