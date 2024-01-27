@@ -15,3 +15,4 @@ Some direct links
 * [ACE Features](https://ace3.acemod.org/wiki/feature/)
 * [ACE Functions](https://ace3.acemod.org/wiki/functions/)
 * [CBA WIKI](https://github.com/CBATeam/CBA_A3/wiki)
+* [CBA Settings](https://github.com/CBATeam/CBA_A3/wiki/CBA-Settings-System#mission-settings)
