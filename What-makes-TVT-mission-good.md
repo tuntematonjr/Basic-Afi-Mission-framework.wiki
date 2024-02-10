@@ -43,6 +43,8 @@ Mission should have as little downtime as possible. Good practices for achieving
     * It's essential to factor in the time it takes to reach the frontline when calculating the total respawn time.
   * Attackers should generally have slightly longer respawn times compared to defenders to ensure balance.
   * This allows defenders to more effectively maintain defensive positions without feeling overwhelmed and helps attackers gather more players for coordinated waves.
+  * Optimal wave times are 20 minutes for attackers and 15 minutes for defenders.
+    * Lowering these values could overwhelm logistics capabilities and result in players spending more time waiting at spawn areas.
 
 ## Gear
 These guidelines serve as a solid foundation, yet flexibility is key to accommodate the specific needs of each mission:
@@ -153,3 +155,27 @@ While both sides don't necessarily need to be aware of each other's missions or 
 * Logical Placement for Narrative Cohesion:
   * Objectives should be thoughtfully situated in locations that align with the mission's narrative and terrain. Haphazardly placing objectives, such as at arbitrary crossroads in the midst of a field or at the base of a valley, detracts from the mission's immersion and authenticity.
   * Consideration should be given to the strategic significance of each objective's location, ensuring that they contribute meaningfully to the mission's overarching narrative and gameplay experience. This approach enhances the mission's coherence and reinforces player engagement.
+
+## Mission Briefing:
+A comprehensive [in-game briefing](https://community.bistudio.com/wiki/createDiaryRecord) text is crucial for ensuring that all players are well-informed and prepared for the mission ahead. [Here is examble briefing, used in one afi event.](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/blob/main/Examples/briefing.sqf)
+* Clear Objectives and Map Links:
+  * The briefing should outline clear objectives, providing players with a clear understanding of their mission goals.
+  * Additionally, links to the map where objectives are located offer invaluable assistance in navigation and coordination during gameplay.
+* Intel and Enemy Forces:
+  * Providing intelligence and images of both friendly and enemy forces helps players identify friendlies and targets, enhancing situational awareness and minimizing friendly fire incidents.
+  * Even limited information about enemy unit compositions aids in tactical decision-making.
+* Orbats:
+  * Including an Order of Battle (Orbat) for friendly forces enhances organizational understanding and facilitates coordination.
+  * Limited details about enemy orbats add depth to the mission without revealing too much information.
+* Rules:
+  * Clear rules regarding map marker usage and looting of enemy gear ensure fair play and prevent confusion.
+  * Restricting the looting of enemy uniforms helps distinguish friendlies from foes, reducing the risk of friendly fire incidents. 
+  * Prohibiting the use of enemy radios prevents unnecessary clutter and confusion on communication channels.
+* Optional Text:
+  * General situation and other "fluff" texts provide context and atmosphere but should be clearly separated from critical information.
+  * This ensures that players can easily distinguish between essential mission details and supplementary narrative elements.
+* Basic Equipment and Assets:
+  * Listing basic equipment and assets available to players ensures they are adequately prepared for the mission.
+  * This information helps players plan their loadouts and strategy effectively.
+* Starting Positions:
+  * Marking starting positions on the map aids in initial coordination and deployment, ensuring a smooth start to the mission and reducing confusion among players.
