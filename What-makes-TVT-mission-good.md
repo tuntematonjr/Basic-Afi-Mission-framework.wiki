@@ -157,7 +157,9 @@ While both sides don't necessarily need to be aware of each other's missions or 
   * Consideration should be given to the strategic significance of each objective's location, ensuring that they contribute meaningfully to the mission's overarching narrative and gameplay experience. This approach enhances the mission's coherence and reinforces player engagement.
 
 ## Mission Briefing:
-A comprehensive [in-game briefing](https://community.bistudio.com/wiki/createDiaryRecord) text is crucial for ensuring that all players are well-informed and prepared for the mission ahead. [Here is examble briefing, used in one afi event.](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/blob/main/Examples/briefing.sqf)
+A comprehensive [in-game briefing](https://community.bistudio.com/wiki/createDiaryRecord) text is crucial for ensuring that all players are well-informed and prepared for the mission ahead.  
+[Here is examble briefing, used in one afi event.](https://github.com/tuntematonjr/Basic-Afi-Mission-framework/blob/main/Examples/briefing.sqf).  
+Most of these thing can and should be automated or at lest base template should be created.
 * Clear Objectives and Map Links:
   * The briefing should outline clear objectives, providing players with a clear understanding of their mission goals.
   * Additionally, links to the map where objectives are located offer invaluable assistance in navigation and coordination during gameplay.
@@ -169,13 +171,16 @@ A comprehensive [in-game briefing](https://community.bistudio.com/wiki/createDia
   * Limited details about enemy orbats add depth to the mission without revealing too much information.
 * Rules:
   * Clear rules regarding map marker usage and looting of enemy gear ensure fair play and prevent confusion.
+    * Clarifying whether creating "magic markers" on the map via side channels is permitted is necessary, as different communities may have varying rules and preferences regarding this practice.
   * Restricting the looting of enemy uniforms helps distinguish friendlies from foes, reducing the risk of friendly fire incidents. 
   * Prohibiting the use of enemy radios prevents unnecessary clutter and confusion on communication channels.
+    * It also reduces confusion, particularly in situations where respawns occur and players are unsure of the new radio frequencies.
 * Optional Text:
   * General situation and other "fluff" texts provide context and atmosphere but should be clearly separated from critical information.
   * This ensures that players can easily distinguish between essential mission details and supplementary narrative elements.
 * Basic Equipment and Assets:
   * Listing basic equipment and assets available to players ensures they are adequately prepared for the mission.
   * This information helps players plan their loadouts and strategy effectively.
+  * Players should not be tasked with counting the number of available vehicles or boxes for their use.
 * Starting Positions:
   * Marking starting positions on the map aids in initial coordination and deployment, ensuring a smooth start to the mission and reducing confusion among players.
