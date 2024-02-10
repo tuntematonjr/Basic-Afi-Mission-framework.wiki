@@ -63,6 +63,13 @@ These guidelines serve as a solid foundation, yet flexibility is key to accommod
     - Conversely, optics can expedite engagements, amplifying their lethality and potentially leading to more static gameplay.
     - Players may gravitate towards sniping from fixed positions, potentially leading to more static gameplay.
     - Casualties are more easily treated if individuals can seek cover when hit
+- Explosives & grenades
+  - The mission should restrict the availability of explosives for infantry to enhance gameplay.
+  - Excessive grenade spamming can detract from enjoyment due to the rapid throwing mechanics in Arma.
+  - Similarly, an overabundance of anti-tank (AT) launchers leading to a constant barrage of rockets towards tanks diminishes the fun factor.
+  - Limiting the use of smokes is also crucial due to engine limitations on smoke particles in Arma.
+  - Each basic rifleman should be equipped with one grenade and one smoke grenade to balance utility and gameplay.
+  - Leaders and medics can carry additional smokes of various colors to facilitate tactical coordination and versatility.
 
 ## Balance & assets
 Achieving perfect balance in missions is an elusive goal. No matter how meticulously you balance assets and gear, player skill introduces unpredictable variables. A highly skilled player wielding a seemingly inferior asset could prove to be a game-changer, while a less proficient player piloting a powerful Apache might inadvertently crash it into a tree shortly after the game begins.
