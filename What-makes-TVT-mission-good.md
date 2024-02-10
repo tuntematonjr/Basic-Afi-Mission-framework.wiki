@@ -1,6 +1,6 @@
 # General
 This serves as a general guide for what constitutes a quality TVT (Team vs. Team) mission, applicable across various styles beyond just AFI missions. While there isn't a singular "right" approach, the following points highlight observed best practices.
-### Mission Design Do's:  
+## Mission Design Do's:  
 
 * **Ensure Enjoyment for All:** Make the mission enjoyable for every participant, providing meaningful roles and tasks.
 * **Give Everyone [Purpose](https://i.imgflip.com/8fdlyc.jpg):** Ensure that every player has something to contribute and feels impactful to the mission's success.
@@ -11,7 +11,7 @@ This serves as a general guide for what constitutes a quality TVT (Team vs. Team
 * **Strategically Place Defensive Positions:** Position defensive strongholds preferably at the mission's start or near the final objective, enhancing the sense of achievement for both defenders and attackers.
 
 
-### Mission Design Don'ts:  
+## Mission Design Don'ts:  
 * **Avoid Imbalanced Gameplay:** Steer clear of situations where one side significantly outmatches the other, leading to frustration and dissatisfaction.
 * **Avoid Unpredictable Outcomes:** Design objectives and gameplay mechanics in a way that allows for strategic planning and meaningful decision-making by both sides.
 * **Don't Underestimate Terrain Impact:** Take into account the terrain and its effects on gameplay, ensuring that assets and strategies remain relevant and effective in various environments.
@@ -103,7 +103,7 @@ While these assets would typically be considered high-impact, the terrain allows
 
 Conversely, in open fields or desert environments where cover is scarce, hard counters may be essential to prevent opposing assets from dominating the battlefield by simply positioning themselves advantageously atop hills and picking off targets with impunity.
 
-## AO (Area of operation) and Objectives
+## Area of Operations (AO) and Objectives
 This is the most important thing with objectives. I would say that they are inseparable. Mixing wrong type of objectives, orbat and AO will be bad mission.  
 
 
@@ -124,3 +124,18 @@ This largely hinges on factors such as terrain characteristics and the number of
 For instance, a 100-meter radius in a forested area might prove too extensive for effective defense, whereas in open desert or fields, a single squad could potentially cover a larger area.
 
 The AO should include chokepoints or key terrain features strategically placed to aid defenders in establishing strong defensive lines.
+
+### Objectives
+In designing objectives, it's crucial to avoid creating impossible tasks.  
+While both sides don't necessarily need to be aware of each other's missions or share identical objectives, there should be intersecting objectives to promote conflict and engagement.
+
+* Avoiding Impossible Objectives:
+  * It's essential to ensure that each side's objectives are within the realm of achievability within the mission's context. Introducing tasks that are inherently impossible to accomplish not only frustrates players but can also undermine the credibility of the mission design.
+    * Players simply need to perceive a mission as impossible for it to be deemed unattractive, leading to a reluctance to participate and a negative overall attitude towards the endeavor. Furthermore, the presence or absence of assets and their corresponding counters significantly influences this perception.
+  * While asymmetrical objectives can add depth to the gameplay, they should remain within the realm of achievability for the respective sides.
+* Intersecting Objectives to Fuel Firefights:
+  * The placement of objectives should be strategic, with a deliberate emphasis on intersecting points to catalyze confrontations between opposing forces. This ensures a consistent flow of combat throughout the mission, keeping players immersed and engaged.
+  * By positioning objectives in areas of contention, the mission fosters dynamic and intense firefights, heightening player enjoyement.
+* Logical Placement for Narrative Cohesion:
+  * Objectives should be thoughtfully situated in locations that align with the mission's narrative and terrain. Haphazardly placing objectives, such as at arbitrary crossroads in the midst of a field or at the base of a valley, detracts from the mission's immersion and authenticity.
+  * Consideration should be given to the strategic significance of each objective's location, ensuring that they contribute meaningfully to the mission's overarching narrative and gameplay experience. This approach enhances the mission's coherence and reinforces player engagement.
