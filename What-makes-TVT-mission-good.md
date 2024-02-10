@@ -118,4 +118,9 @@ Therefore, borders are beneficial if the objective is to create a conventional b
 However, borders may not be necessary if the goal is to foster more unconventional warfare. In such scenarios, there's no clear defensive line, and gameplay revolves around hit-and-run tactics and ambushes characteristic of guerrilla fighting. Objectives can be more flexible, potentially involving tasks like locating enemy camps or caches.
 
 
-### Size of AO
+### Size of Area of Operations (AO)
+This largely hinges on factors such as terrain characteristics and the number of defender squads available. The primary consideration is determining the extent of the area a defending squad must cover. In dense forests, a squad's defensive effectiveness is diminished compared to open terrain.
+
+For instance, a 100-meter radius in a forested area might prove too extensive for effective defense, whereas in open desert or fields, a single squad could potentially cover a larger area.
+
+The AO should include chokepoints or key terrain features strategically placed to aid defenders in establishing strong defensive lines.
