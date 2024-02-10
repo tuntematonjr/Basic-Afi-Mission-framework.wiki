@@ -1,5 +1,5 @@
 # General
-This serves as a general guide for what constitutes a quality TVT (Team vs. Team) mission, applicable across various styles beyond just AFI missions. While there isn't a singular "right" approach, the following points highlight observed best practices.
+This serves as a general guide for what constitutes a quality TVT (Team vs. Team) mission, applicable across various styles beyond just AFI missions. While there isn't a singular "right" approach, the following points highlight observed best practices. This guide covers points relevant to both single-life and respawn missions, offering valuable insights applicable to both formats.
 ## Mission Design Do's:  
 
 * **Ensure Enjoyment for All:** Make the mission enjoyable for every participant, providing meaningful roles and tasks.
@@ -27,6 +27,7 @@ This serves as a general guide for what constitutes a quality TVT (Team vs. Team
 Mission should have as little downtime as possible. Good practices for achieving this include: 
 * Immediate Access to Gear:
   * Players should have immediate access to all necessary gear without the need to scavenge from boxes or an arsenal.
+    * While having an arsenal or boxes available is not prohibited and can serve as an additional option, players should not be obligated to use them in any way. Moreover, the presence of these facilities should not impact the amount of time players spend waiting at the base.
   * Basic equipment and essentials should be readily available to each player at the mission's outset.
   * Additional items should be conveniently accessible, ideally stored within their vehicle for easy distribution while on the move.
   * Alternatively, if vehicle storage isn't feasible, these extras should be contained in boxes located at the squad's starting point.
@@ -36,6 +37,12 @@ Mission should have as little downtime as possible. Good practices for achieving
   * The mission should minimize unnecessary travel time at the start.
   * Defenders should start near the frontline, while attackers should have minimal distance to cover from their spawn point.
   * While some may enjoy a leisurely 10-minute drive to appreciate the scenery, the majority would prefer to dive straight into the action.
+
+* Waiting after respawn:
+  * The time between dying, respawning, and returning to the frontline is a critical aspect of mission design.
+    * It's essential to factor in the time it takes to reach the frontline when calculating the total respawn time.
+  * Attackers should generally have slightly longer respawn times compared to defenders to ensure balance.
+  * This allows defenders to more effectively maintain defensive positions without feeling overwhelmed and helps attackers gather more players for coordinated waves.
 
 ## Gear
 These guidelines serve as a solid foundation, yet flexibility is key to accommodate the specific needs of each mission:
