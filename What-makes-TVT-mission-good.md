@@ -2,7 +2,7 @@
 ### Mission Design Do's:  
 
 * **Ensure Enjoyment for All:** Make the mission enjoyable for every participant, providing meaningful roles and tasks.
-* **Give Everyone [Purpose](https://imgflip.com/i/8fdlyc):** Ensure that every player has something to contribute and feels impactful to the mission's success.
+* **Give Everyone [Purpose](https://i.imgflip.com/8fdlyc.jpg):** Ensure that every player has something to contribute and feels impactful to the mission's success.
 * **[Avoid Cannon Fodder Syndrome:](https://i.redd.it/8840zgjup4y61.jpg)** Prevent players from feeling disposable or insignificant; everyone should have a chance to shine.
 * **Foster Balanced Gameplay:** Design the mission to allow both sides a fair chance at victory, with attackers succeeding through good performance and defenders through excellent performance.
 * **Incorporate Defensive Phases:** Introduce phases where defenders hold strong positions to challenge attackers, allowing for a sense of accomplishment on both sides.
