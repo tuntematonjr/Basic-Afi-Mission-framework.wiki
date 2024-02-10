@@ -1,4 +1,5 @@
 # General
+This serves as a general guide for what constitutes a quality TVT (Team vs. Team) mission, applicable across various styles beyond just AFI missions. While there isn't a singular "right" approach, the following points highlight observed best practices.
 ### Mission Design Do's:  
 
 * **Ensure Enjoyment for All:** Make the mission enjoyable for every participant, providing meaningful roles and tasks.
