@@ -19,8 +19,7 @@ This serves as a general guide for what constitutes a quality TVT (Team vs. Team
 * **Avoid Excessive Hard Counters:** Limit the number of hard counters in the mission design to prevent assets from being rendered ineffective or irrelevant, promoting balanced and engaging gameplay.
 * **Avoid Strict Victory Conditions:** Allowing each side to define their own goals and determine what constitutes success based on their objectives and gameplay style.
 * **Avoid Bypass Opportunities:** Design the mission layout to prevent attackers from easily bypassing defenders, avoiding situations where defenders become frustrated by the inability to regain control.
-
-
+* **Avoid making mission what is jus fun idea to you:** Ensure that the mission design isn't solely based on personal preferences or the allure of flashy assets. Prioritize creating an experience that is enjoyable and engaging for players.
 
 # Mission design
 ## Time usage
