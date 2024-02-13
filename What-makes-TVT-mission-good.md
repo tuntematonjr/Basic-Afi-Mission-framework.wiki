@@ -22,6 +22,31 @@ This serves as a general guide for what constitutes a quality TVT (Team vs. Team
 * **Avoid making mission what is just fun idea to you:** Ensure that the mission design isn't solely based on personal preferences or the allure of flashy assets. Prioritize creating an experience that is enjoyable and engaging for players.
 
 # Mission design
+
+## Medical
+> You want the medic to get you back into the fight quicker than a respawn wave, and you dont want to be left in a position where you blink at grass for 20 minutes with out anyone around to help you.
+
+There isn't a universally correct approach to configuring ACE Medical settings. It's crucial to tailor the settings to suit the specific mission parameters, including the desired pacing, whether it's single-life or respawn, and the intended atmosphere and player base. However, here are some key considerations to keep in mind:
+
+* Medics should not merely function as riflemen with extra bandages.
+  * Medics should be regarded as valuable assets within the mission.
+    * A skilled medic and effective medical system can enhance the mission atmosphere, salvage critical situations, and inspire memorable narratives.
+    * Additionally, medics have the power to provide second chances to fellow players, further enriching the overall gameplay experience.
+    * In missions utilizing respawn and ticket systems, players should have the ability to conserve tickets by receiving medical attention and avoiding unnecessary deaths.
+  * Medical settings should strike a balance, avoiding excessive harshness while still maintaining an appropriate level of challenge.
+    * If players dies instantaneously, the role of medics becomes redundant and less engaging.
+    * Basic soldiers should possess the ability to administer basic first aid to patch wounds, but they should still rely on medics for more comprehensive treatment. Additionally, heavily wounded individuals should require the intervention of a medic to stabilize and revive them.
+    * The medical system should strike a balance, avoiding excessive complexity. It's unrealistic to expect the majority of players to possess the skills of real-life medics. Therefore, requiring extensive guides for medical treatment may not be engaging for most players.
+    * Players should not be left staring at a black screen for an extended period while waiting for a medic to attend to them.
+      * Following the stabilization of a patient's vital signs, the epinephrine settings should be configured to allow patients to regain consciousness within 30 seconds after administration.
+      * Consideration should be given to disabling instant fatal damage settings, as this provides medics with an opportunity to intervene and save lives if they react swiftly.
+         * The necessity of keeping someone alive encourages players to collaborate and share the responsibility of patching wounds and administering CPR.
+         * The urgency of saving someone who has been severely injured during a firefight adds intensity and excitement to the gameplay.
+         * Successfully saving someone imparts a sense of accomplishment and satisfaction to players.
+      * In a respawn system, receiving assistance from a medic to get back on one's feet should be quicker than opting for a standard respawn.
+* Implementing a medical system that requires medics to administer treatment may slightly slow down the pace of the game.
+  * This slowdown can be beneficial as it provides defenders with additional time to maintain their defensive lines and prevent them from collapsing too quickly.
+
 ## Time usage
 Mission should have as little downtime as possible. Good practices for achieving this include: 
 * Immediate Access to Gear:
